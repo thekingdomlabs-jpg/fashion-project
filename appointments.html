@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion House - Appointments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <marquee behavior="scroll" direction="left">
+        Welcome to Gidan Zane! Don't miss our Summer Collection Launch next week!
+    </marquee>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="products.html">Product Showcase</a> |
+        <a href="trustees.html">Board of Trustees</a> |
+        <a href="appointments.html"> Appointments</a> |
+        <a href="events.html">Upcoming Events</a>
+    </nav>
+
+    <main>
+        <h2>Book a Consultation</h2>
+        <p>Ready for a custom fitting or need styling advice? Reach out to us to schedule an exclusive session at our studio.</p>
+        
+        <form style="background-color: #fafafa; padding: 20px; border-radius: 8px; border: 1px solid #ddd;">
+            <label for="name"><strong>Full Name:</strong></label><br>
+            <input type="text" id="name" name="name" style="width: 100%; padding: 8px; margin: 5px 0 15px 0;" required><br>
+            
+            <label for="service"><strong>Service Required:</strong></label><br>
+            <select id="service" name="service" style="width: 100%; padding: 8px; margin: 5px 0 15px 0;">
+                <option value="bespoke">Bespoke Tailoring</option>
+                <option value="bridal">Bridal Consultation</option>
+                <option value="styling">Personal Styling</option>
+                <option value="general">General Inquiry</option>
+            </select><br>
+
+            <label for="date"><strong>Preferred Date:</strong></label><br>
+            <input type="date" id="date" name="date" style="width: 100%; padding: 8px; margin: 5px 0 15px 0;"><br>
+            
+            <label for="message"><strong>Additional Details:</strong></label><br>
+            <textarea id="message" name="message" rows="4" style="width: 100%; padding: 8px; margin: 5px 0 15px 0;"></textarea><br>
+            
+            <button type="button" style="background-color: #222; color: #fff; padding: 10px 20px; border: none; cursor: pointer; border-radius: 4px;">Submit Request</button>
+        </form>
+    </main>
+    <footer>
+        Copyright 2026 MIVA Open University COS 106 GROUP 19 - All Rights Reserved
+    </footer>
+
+    <script src="JS/script.js"></script>
+    
+</body>
+</html>
